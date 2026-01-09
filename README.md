@@ -4,7 +4,7 @@ Envrionment for working with AWS VCFs
 
 ## Getting started
 
-1. Ensure Python 3.6+ is installed on your system
+1. Ensure Python 3.13 is installed on your system
 
 1. Create an AWS user for running the VCFs and attach the admin or readonly role.
 
